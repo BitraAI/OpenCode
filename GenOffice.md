@@ -1,4 +1,4 @@
-Update .config/opencode/opencode.json
+Update .config/opencode/opencode.json to add GenOffice MCP
 
 {
   "mcp": {
