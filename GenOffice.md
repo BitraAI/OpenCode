@@ -16,3 +16,17 @@ Update .config/opencode/opencode.json to add GenOffice MCP
     }
   }
 }
+
+Test GenOffice
+Try this prompt inside OpenCode:
+
+Use GenOffice MCP to create a PowerPoint presentation about NVIDIA DGX Spark.
+
+Create 5 slides with:
+- Title slide
+- DGX Spark architecture
+- GPU specifications
+- AI model capabilities
+- Conclusion
+
+Save as DGX_Spark.pptx.
