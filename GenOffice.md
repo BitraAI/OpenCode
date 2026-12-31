@@ -30,3 +30,6 @@ Create 5 slides with:
 - Conclusion
 
 Save as DGX_Spark.pptx.
+
+Install uv
+$ wget -qO- https://astral.sh/uv/install.sh | sh
